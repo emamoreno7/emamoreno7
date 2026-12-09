@@ -32,3 +32,7 @@ The mobile interface also lets me set daily posting limits, minimum intervals, a
 The content library shows items and their publishing status. The interface is not independent proof that each post reached the external platform or that all provider failovers have been tested.
 
 The product remains in development and the source is private.
+
+## DOTCOM project page
+
+[AutoPilot](https://bydotcom.com/en/products/autopilot/) · [Controlled AI agents: engineering guide](https://bydotcom.com/en/insights/controlled-ai-agents/).
