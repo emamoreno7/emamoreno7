@@ -15,3 +15,7 @@ EmA is a native Android prototype written in Kotlin and Jetpack Compose. The ide
 At the current prototype stage, the work focuses on permission handling, notification access and filtering by application. Parsing amounts, storing events and building the main product interface are still pending.
 
 I want to keep financial notification content out of release logs and analytics. That is a design requirement, not a verified privacy guarantee for a finished application. Physical-device testing is part of the work.
+
+## DOTCOM project page
+
+[DOTCOM OS — mobile data protection research](https://bydotcom.com/en/products/dotcom-os/).
