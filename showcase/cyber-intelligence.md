@@ -38,3 +38,7 @@ The numbers come from the project's internal engineering record; they describe t
 For the NLI experiment, I'm using a pinned ONNX model on CPU with a 512-token limit. Model identity and runtime metrics are recorded alongside the analysis. I'm still evaluating inference performance and the behavior of the integrated system. I don't consider it production-ready.
 
 SENTINEL-AI adapts [ARTEX](https://github.com/Autumn-27/ARTEX) (AGPL-3.0, as identified in the upstream documentation). My work here concerns CYBER-AI, the integration and the evidence-validation layer, not authorship of the original ARTEX platform. Security testing is intended for authorized environments.
+
+## DOTCOM project pages
+
+[CYBER AI](https://bydotcom.com/en/products/cyber-ai/) · [SENTINEL](https://bydotcom.com/en/products/sentinel/) · [Evidence-based software audit guide](https://bydotcom.com/en/insights/evidence-based-software-audit/).
