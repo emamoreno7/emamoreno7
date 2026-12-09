@@ -33,3 +33,9 @@ The pilot has a rule-based exercise recommendation feature. Generative AI is sti
 ## Stack
 
 Next.js and React, TypeScript, Supabase Auth, PostgreSQL, RLS and versioned SQL migrations. The individual projects differ in their deployment and data models.
+
+## DOTCOM business technology portfolio
+
+[DOTCOM RETAIL](https://bydotcom.com/en/products/retail/) · [DOTCOM BEAUTY](https://bydotcom.com/en/products/beauty/) · [DOTCOM FITNESS](https://bydotcom.com/en/products/fitness/).
+
+Related guides: [AI-assisted retail document intake](https://bydotcom.com/en/insights/ai-retail-document-intake/) and [beauty treatment profitability](https://bydotcom.com/en/insights/beauty-treatment-profitability/).
